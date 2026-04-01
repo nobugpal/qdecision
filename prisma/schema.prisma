@@ -1,0 +1,58 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum SessionStatus {
+  created
+  classified
+  questioned
+  answered
+  quick_ready
+  full_ready
+  failed
+}
+
+enum FeedbackRating {
+  very_understood
+  somewhat_helpful
+  too_generic
+  missed_the_point
+}
+
+model DecisionSession {
+  id             String        @id @default(cuid())
+  ownerId        String?
+  rawText        String
+  preferredTone  String?
+  llmConfig      Json?
+  status         SessionStatus @default(created)
+  classification Json?
+  questions      Json?
+  answers        Json?
+  quickCard      Json?
+  fullReport     Json?
+  telemetry      Json?
+  createdAt      DateTime      @default(now())
+  updatedAt      DateTime      @updatedAt
+  feedbacks      Feedback[]
+
+  @@index([createdAt])
+  @@index([ownerId, updatedAt])
+  @@index([status, updatedAt])
+}
+
+model Feedback {
+  id        String          @id @default(cuid())
+  sessionId String
+  rating    FeedbackRating
+  comment   String?
+  createdAt DateTime        @default(now())
+  session   DecisionSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+
+  @@index([sessionId, createdAt])
+}

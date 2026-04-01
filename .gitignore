@@ -1,0 +1,12 @@
+.next
+node_modules
+coverage
+playwright-report
+test-results
+dist
+.DS_Store
+*.log
+logs
+.env
+tsconfig.tsbuildinfo
+src/generated/prisma

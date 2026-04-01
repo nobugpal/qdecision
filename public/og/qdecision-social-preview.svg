@@ -1,0 +1,55 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="56" x2="1094" y2="578" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F1E6"/>
+      <stop offset="0.56" stop-color="#F0E2CC"/>
+      <stop offset="1" stop-color="#E4CEAA"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2A2119"/>
+      <stop offset="1" stop-color="#573825"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" rx="32" fill="url(#bg)"/>
+  <circle cx="1038" cy="118" r="150" fill="#F5DDB8" fill-opacity="0.45"/>
+  <circle cx="164" cy="520" r="140" fill="#EAD5B4" fill-opacity="0.3"/>
+
+  <rect x="72" y="64" width="184" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.88" stroke="#D9C4A7"/>
+  <text x="164" y="91" text-anchor="middle" fill="#5D4735" font-size="18" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="3">QDECISION</text>
+
+  <text x="72" y="214" fill="#2A2119" font-size="68" font-family="Iowan Old Style, Georgia, serif" font-weight="700">
+    Chinese decision engine
+  </text>
+  <text x="72" y="282" fill="#2A2119" font-size="68" font-family="Iowan Old Style, Georgia, serif" font-weight="700">
+    for clear judgment
+  </text>
+
+  <text x="72" y="362" fill="#5A4638" font-size="27" font-family="Inter, Arial, sans-serif">
+    One messy question in. A real tilt, a first move,
+  </text>
+  <text x="72" y="402" fill="#5A4638" font-size="27" font-family="Inter, Arial, sans-serif">
+    and three differentiated future paths out.
+  </text>
+
+  <rect x="72" y="466" width="342" height="86" rx="24" fill="#FFFFFF" fill-opacity="0.9" stroke="#D8C2A4"/>
+  <text x="104" y="501" fill="#85613D" font-size="16" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">LOCAL-FIRST</text>
+  <text x="104" y="534" fill="#2B211A" font-size="24" font-family="Inter, Arial, sans-serif" font-weight="600">Ollama + OpenAI</text>
+
+  <rect x="720" y="112" width="396" height="392" rx="32" fill="url(#panel)"/>
+  <text x="766" y="168" fill="#D8B38B" font-size="16" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">FLOW</text>
+
+  <rect x="766" y="196" width="304" height="58" rx="18" fill="#FFF3E1"/>
+  <text x="918" y="232" text-anchor="middle" fill="#3B2D23" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Question</text>
+
+  <path d="M918 254V292" stroke="#C8A784" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="766" y="292" width="304" height="58" rx="18" fill="#FFF9F1"/>
+  <text x="918" y="328" text-anchor="middle" fill="#3B2D23" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Judgment</text>
+
+  <path d="M918 350V388" stroke="#C8A784" stroke-width="4" stroke-linecap="round"/>
+
+  <rect x="766" y="388" width="304" height="72" rx="18" fill="#F7E8D1"/>
+  <text x="918" y="422" text-anchor="middle" fill="#3B2D23" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Future Paths</text>
+  <text x="918" y="447" text-anchor="middle" fill="#705A47" font-size="16" font-family="Inter, Arial, sans-serif">recommended | conservative | high risk</text>
+</svg>

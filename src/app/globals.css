@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --page-bg: radial-gradient(circle at top left, rgba(255, 240, 214, 0.78), transparent 28%),
+    radial-gradient(circle at top right, rgba(229, 196, 145, 0.24), transparent 24%),
+    linear-gradient(180deg, #f6efe2 0%, #f4ecdf 44%, #f2eadf 100%);
+}
+
+html {
+  min-height: 100%;
+  background: #f7f2e8;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--page-bg);
+  font-family:
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Noto Sans CJK SC",
+    sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family:
+    "Iowan Old Style",
+    "Palatino Linotype",
+    "Book Antiqua",
+    "Noto Serif SC",
+    "Songti SC",
+    serif;
+  line-height: 1.08;
+}
+
+::selection {
+  background: rgba(200, 155, 76, 0.35);
+}
+
+@layer base {
+  * {
+    @apply border-transparent;
+  }
+
+  button,
+  input,
+  textarea {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-[28px] border border-black/5 bg-white/85 shadow-panel backdrop-blur-sm;
+  }
+
+  .panel-muted {
+    @apply rounded-[24px] border border-black/5 bg-fog/85 shadow-soft;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center rounded-full border border-black/10 bg-white/70 px-3 py-1 text-xs font-semibold uppercase tracking-[0.22em] text-ink/70;
+  }
+
+  .button-primary {
+    @apply inline-flex items-center justify-center rounded-full bg-ink px-6 py-3 text-sm font-semibold text-paper transition hover:-translate-y-0.5 hover:bg-pine disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .button-secondary {
+    @apply inline-flex items-center justify-center rounded-full border border-ink/10 bg-white/80 px-5 py-3 text-sm font-semibold text-ink transition hover:-translate-y-0.5 hover:bg-white;
+  }
+
+  .skeleton-wave {
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.4), rgba(239, 230, 215, 0.8), rgba(255, 255, 255, 0.4));
+    background-size: 200% 100%;
+    animation: shimmer 1.4s linear infinite;
+  }
+}
+
+textarea,
+input {
+  font-size: clamp(1rem, 1.2vw, 1.125rem);
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 88px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.12;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}

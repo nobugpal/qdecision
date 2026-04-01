@@ -1,0 +1,83 @@
+<svg width="1440" height="840" viewBox="0 0 1440 840" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="88" y1="72" x2="1284" y2="756" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7F1E7"/>
+      <stop offset="0.55" stop-color="#F1E5D4"/>
+      <stop offset="1" stop-color="#E6D3B7"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#FBF4EA" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="darkPanel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2B2119"/>
+      <stop offset="1" stop-color="#5A3825"/>
+    </linearGradient>
+    <filter id="shadow" x="-40" y="-40" width="1520" height="920" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#7B5A3A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="840" rx="36" fill="url(#bg)"/>
+  <circle cx="1208" cy="104" r="198" fill="#F3D9B0" fill-opacity="0.35"/>
+  <circle cx="156" cy="708" r="176" fill="#EAD7B5" fill-opacity="0.32"/>
+
+  <g filter="url(#shadow)">
+    <rect x="56" y="56" width="1328" height="728" rx="34" fill="#FFF9F1" fill-opacity="0.62"/>
+  </g>
+
+  <rect x="108" y="118" width="152" height="38" rx="19" fill="#FFFFFF" fill-opacity="0.88" stroke="#D7C0A0"/>
+  <text x="184" y="143" text-anchor="middle" fill="#594431" font-size="16" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="3">LOCAL-FIRST</text>
+
+  <text x="110" y="248" fill="#2A211A" font-size="76" font-family="Iowan Old Style, Georgia, serif" font-weight="700">
+    Qdecision
+  </text>
+  <text x="110" y="330" fill="#473427" font-size="34" font-family="Iowan Old Style, Georgia, serif" font-weight="600">
+    Chinese decision engine for
+  </text>
+  <text x="110" y="374" fill="#473427" font-size="34" font-family="Iowan Old Style, Georgia, serif" font-weight="600">
+    judgment, action, and future paths
+  </text>
+
+  <text x="110" y="452" fill="#5A4638" font-size="24" font-family="Inter, Arial, sans-serif">
+    Not a generic AI chat page.
+  </text>
+  <text x="110" y="492" fill="#5A4638" font-size="24" font-family="Inter, Arial, sans-serif">
+    It turns one messy question into a clear tilt, a first move,
+  </text>
+  <text x="110" y="532" fill="#5A4638" font-size="24" font-family="Inter, Arial, sans-serif">
+    and three genuinely different futures.
+  </text>
+
+  <rect x="110" y="594" width="244" height="78" rx="22" fill="#2B2119"/>
+  <text x="232" y="626" text-anchor="middle" fill="#F7F0E6" font-size="18" font-family="Inter, Arial, sans-serif" font-weight="700">Question -> Judgment</text>
+  <text x="232" y="651" text-anchor="middle" fill="#D9C9B5" font-size="16" font-family="Inter, Arial, sans-serif">2-4 questions only</text>
+
+  <rect x="376" y="594" width="222" height="78" rx="22" fill="#FFFFFF" fill-opacity="0.88" stroke="#D5BE9E"/>
+  <text x="487" y="626" text-anchor="middle" fill="#3B2D22" font-size="18" font-family="Inter, Arial, sans-serif" font-weight="700">Ollama | OpenAI</text>
+  <text x="487" y="651" text-anchor="middle" fill="#6B5849" font-size="16" font-family="Inter, Arial, sans-serif">local-first, provider-flexible</text>
+
+  <g transform="translate(760 120)">
+    <rect width="560" height="600" rx="32" fill="url(#panel)" stroke="#DDC9AA"/>
+    <rect x="34" y="30" width="492" height="90" rx="26" fill="#FFF4E3"/>
+    <text x="62" y="62" fill="#86613D" font-size="15" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">START HERE</text>
+    <text x="62" y="93" fill="#2C221B" font-size="28" font-family="Iowan Old Style, Georgia, serif" font-weight="700">What is the hardest decision right now?</text>
+
+    <rect x="34" y="146" width="492" height="156" rx="28" fill="#FFFFFF" stroke="#E8D9C4"/>
+    <text x="62" y="183" fill="#8F6640" font-size="14" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">INPUT</text>
+    <text x="62" y="220" fill="#3C2E23" font-size="24" font-family="Inter, Arial, sans-serif" font-weight="600">Should I leave my job</text>
+    <text x="62" y="254" fill="#3C2E23" font-size="24" font-family="Inter, Arial, sans-serif" font-weight="600">to go all-in on my side project?</text>
+    <text x="62" y="284" fill="#7A685A" font-size="18" font-family="Inter, Arial, sans-serif">The system extracts only the variables that can change the answer.</text>
+
+    <path d="M280 302V346" stroke="#D7C0A0" stroke-width="4" stroke-linecap="round"/>
+
+    <rect x="64" y="348" width="432" height="88" rx="24" fill="#FFFFFF" stroke="#E8D9C4"/>
+    <text x="92" y="381" fill="#8F6640" font-size="14" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">QUESTION 1</text>
+    <text x="92" y="412" fill="#2C221B" font-size="24" font-family="Inter, Arial, sans-serif" font-weight="600">What are you most trying to protect?</text>
+
+    <rect x="64" y="458" width="432" height="118" rx="28" fill="url(#darkPanel)"/>
+    <text x="92" y="494" fill="#D5B189" font-size="14" font-family="Inter, Arial, sans-serif" font-weight="700" letter-spacing="2">JUDGMENT</text>
+    <text x="92" y="530" fill="#FFF7ED" font-size="30" font-family="Iowan Old Style, Georgia, serif" font-weight="700">Run a reversible test first.</text>
+    <text x="92" y="560" fill="#E4D3C3" font-size="18" font-family="Inter, Arial, sans-serif">Do not treat uncertainty as a signal to make a permanent move.</text>
+  </g>
+</svg>
